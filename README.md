@@ -1,28 +1,3 @@
-
-
-![SpringBoot-Angular-TrainingCenter-Management](https://socialify.git.ci/walidbosso/SpringBoot-Angular-TrainingCenter-Management/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
-
-
-<p align="center">
-<a href="https://github.com/walidbosso/SpringBoot-Angular-TrainingCenter-Management">
-<img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/> </a>
-</p>
-<div align="center">
-  
-  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=walidbosso&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/walidbosso/SpringBoot-Angular-TrainingCenter-Management)
-
-  <p align="center">
-<a href="https://github.com/walidbosso/SpringBoot-Angular-TrainingCenter-Management">
-<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fwalidbosso%2FSpringBoot-Angular-TrainingCenter-Management&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" /></a>
-</p>
-
-<a href="https://github.com/walidbosso/SpringBoot-Angular-TrainingCenter-Management">
-  <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
-  <a/>
-</a>
-
-
-<br/>
   
 # Training Center Management with Spring Boot, Angular, and MySQL
   
@@ -134,26 +109,20 @@ This project operates under the **MIT License**. Refer to the [LICENSE](LICENSE)
 
 Your feedback and contributions are invaluable! Feel free to open issues, submit pull requests, or connect for discussions.
 
-- Contact me in [LinkedIn](https://www.linkedin.com/in/walidbosso) for questions. 
+- Contact me in [LinkedIn](https://www.linkedin.com/in/ExploAi) for questions. 
 
 <br>
 
 <div align="center">
   
-----------------------
-> >  <br/> &copy; *Walid BOUSSOU, Mohamed Aymane ASSLADDAY, Soulaimane OULED TALEB*   🇲🇦 😄 <br/>  
-----------------------
 
-<details open disabled>
-
-<summary>👏 Thanks for the support </summary>
 
 ## Stargazers
 
 
 <div align="center">
 
-[![Stargazers repo roster for @walidbosso/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/stars/dark/walidbosso/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/walidbosso/SpringBoot-Angular-TrainingCenter-Management/stargazers)
+[![Stargazers repo roster for @ExploAi/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/stars/dark/ExploAi/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/ExploAi/SpringBoot-Angular-TrainingCenter-Management/stargazers)
 
 
 
@@ -163,14 +132,14 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <div align="center" >
 
-[![Forkers repo roster for @walidbosso/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/forks/dark/walidbosso/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/walidbosso/SpringBoot-Angular-TrainingCenter-Management/network/members)
+[![Forkers repo roster for @ExploAi/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/forks/dark/ExploAi/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/ExploAi/SpringBoot-Angular-TrainingCenter-Management/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://contrib.rocks/image?repo=walidbosso/SpringBoot-Angular-TrainingCenter-Management"/>
+<a href = "https://github.com/ExploAi">
+  <img src = "https://contrib.rocks/image?repo=ExploAi/SpringBoot-Angular-TrainingCenter-Management"/>
 </a>
 
 
@@ -179,39 +148,16 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 <div align="center">
 
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/walidbosso/SpringBoot-Angular-TrainingCenter-Management?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/ExploAi/SpringBoot-Angular-TrainingCenter-Management?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/walidbosso/SpringBoot-Angular-TrainingCenter-Management?style=social)
+![GitHub License](https://img.shields.io/github/license/ExploAi/SpringBoot-Angular-TrainingCenter-Management?style=social)
 
 
 
 
 </div>
-
-
-𝚂𝚑𝚘𝚠 𝚜𝚘𝚖𝚎 💙 𝚋𝚢 𝚜𝚝𝚊𝚛𝚛𝚒𝚗𝚐 ⭐ 𝚝𝚑𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚢!
-
-<br/>
-
-
-
-<a href = "https://github.com/walidbosso">
-  <img src = "light.gif" width="100%"/>
-</a>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "2070f812d6a581d5782c2df2f13165e8.gif" width="100%"/>
-</a>
-
-<a href = "https://github.com/walidbosso">
-  <img src = "light.gif" width="100%"/>
-</a>
-
-<p align="center"><a href="#"><img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" alt="Back to top" height="20"/></a></p>
-<p ><a href="#top"><img src="https://img.shields.io/static/v1?label&message=Back+to+Top&color=0b6ab3&style=flat&logo=java" alt="Back to Top" align="center" /></a></p>
-
 
 
