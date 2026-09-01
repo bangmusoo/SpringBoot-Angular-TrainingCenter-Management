@@ -109,7 +109,7 @@ This project operates under the **MIT License**. Refer to the [LICENSE](LICENSE)
 
 Your feedback and contributions are invaluable! Feel free to open issues, submit pull requests, or connect for discussions.
 
-- Contact me in [LinkedIn](https://www.linkedin.com/in/ExploAi) for questions. 
+- Contact me in [LinkedIn](https://github.com/METEResearch) for questions. 
 
 <br>
 
@@ -122,7 +122,7 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <div align="center">
 
-[![Stargazers repo roster for @ExploAi/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/stars/dark/ExploAi/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/ExploAi/SpringBoot-Angular-TrainingCenter-Management/stargazers)
+[![Stargazers repo roster for @METE Research/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/stars/dark/METEResearch/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/METEResearch/SpringBoot-Angular-TrainingCenter-Management/stargazers)
 
 
 
@@ -132,14 +132,14 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <div align="center" >
 
-[![Forkers repo roster for @ExploAi/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/forks/dark/ExploAi/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/ExploAi/SpringBoot-Angular-TrainingCenter-Management/network/members)
+[![Forkers repo roster for @METE Research/SpringBoot-Angular-TrainingCenter-Management](http://reporoster.com/forks/dark/METEResearch/SpringBoot-Angular-TrainingCenter-Management)](https://github.com/METEResearch/SpringBoot-Angular-TrainingCenter-Management/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://contrib.rocks/image?repo=ExploAi/SpringBoot-Angular-TrainingCenter-Management"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://contrib.rocks/image?repo=METEResearch/SpringBoot-Angular-TrainingCenter-Management"/>
 </a>
 
 
@@ -148,12 +148,12 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 <div align="center">
 
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/ExploAi/SpringBoot-Angular-TrainingCenter-Management?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/METEResearch/SpringBoot-Angular-TrainingCenter-Management?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/ExploAi/SpringBoot-Angular-TrainingCenter-Management?style=social)
+![GitHub License](https://img.shields.io/github/license/METEResearch/SpringBoot-Angular-TrainingCenter-Management?style=social)
 
 
 
